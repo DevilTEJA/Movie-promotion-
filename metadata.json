@@ -1,0 +1,6 @@
+{
+  "name": "CineSutra",
+  "description": "Premium Indian cinema membership, discovery, film promotion, and curated project platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
